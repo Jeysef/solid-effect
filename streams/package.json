@@ -1,0 +1,48 @@
+{
+  "name": "@solid-effect/streams",
+  "version": "0.1.0",
+  "description": "Reactive streams integration between Effect-TS and SolidJS",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "dev": "tsup src/index.ts --format esm --dts --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "solid-js": "^1.8.0",
+    "effect": "^3.0.0"
+  },
+  "devDependencies": {
+    "solid-js": "^1.8.11",
+    "effect": "^3.9.2",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "solidjs",
+    "effect-ts",
+    "reactive",
+    "streams"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

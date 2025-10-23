@@ -1,0 +1,19 @@
+{
+  "name": "solid-effect",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Monorepo for SolidJS Effect integrations (workspaces)",
+  "workspaces": [
+    "streams",
+    "*/"
+  ],
+  "scripts": {
+    "bootstrap": "pnpm install",
+    "build": "pnpm -w -F @solid-effect/streams run build",
+    "dev": "pnpm -w -F @solid-effect/streams run dev",
+    "typecheck": "pnpm -w -F @solid-effect/streams run typecheck",
+    "clean": "pnpm -w -r exec -- rimraf ./dist"
+  },
+  "packageManager": "pnpm@8.0.0",
+  "license": "MIT"
+}
